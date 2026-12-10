@@ -64,7 +64,8 @@ resultat = lycee.groupby("secteur").agg(
     ips_moyen=("ips_voie_gt", "mean"),
     va_moyenne=("va_men_total", "mean"),
 )
-print(resultat)
+# print(resultat)
+print(resultat.round(1).fillna("Néant").to_markdown())
 #################################################################################
 # codage et affichage à 2 décimales du coefficient de corrélation
 correlation = lycee["ips_voie_gt"].corr(lycee["taux_men_total"])
