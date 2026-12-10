@@ -65,3 +65,6 @@ resultat = lycee.groupby("secteur").agg(
 )
 print(resultat)
 #################################################################################
+# codage et affichage à 2 décimales du coefficient de corrélation
+correlation = lycee["ips_voie_gt"].corr(lycee["taux_men_total"])
+print("Correlation =", round(correlation, 2))
