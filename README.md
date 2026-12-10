@@ -14,6 +14,7 @@ fr-en-indicateurs-de-resultat-des-lycees-gt_v2.csv
 ```
 import pandas as pd
 https://github.com/jlregola/projet_lycees_region
+import matplotlib.pyplot as plt
 
 Selection des colonnes dans les df
 ```
@@ -27,6 +28,7 @@ affichage du nb de colonnes de lignes et de valeurs manquantes par df et colonne
 # fusion des deux df par la colonne commune "uai" et affichage du nb lignes et colonnes
 # affichage de la df resultat
 codage et affichage à 2 décimales du coefficient de corrélation
+ Codage enregistrement et affichage du nuage de points
 ```
 
 

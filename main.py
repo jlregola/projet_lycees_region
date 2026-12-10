@@ -1,3 +1,4 @@
+import matplotlib.pyplot as plt
 import pandas as pd
 
 # préparation des données nécessaires au projet
@@ -68,3 +69,29 @@ print(resultat)
 # codage et affichage à 2 décimales du coefficient de corrélation
 correlation = lycee["ips_voie_gt"].corr(lycee["taux_men_total"])
 print("Correlation =", round(correlation, 2))
+#################################################################################
+# Codage enregistrement et affichage du nuage de points
+# Une ligne par lycée : résultats et IPS
+lycees = resultat_aura.merge(ips_aura[["uai", "ips_voie_gt"]], on="uai")
+
+# Une couleur par secteur, la même dans les deux graphes
+couleurs = {"public": "tab:blue", "privé sous contrat": "tab:orange"}
+
+# 1. Nuage de points : une couleur par secteur
+for secteur in ["public", "privé sous contrat"]:
+    groupe = lycees[lycees["secteur"] == secteur]
+    plt.scatter(
+        groupe["ips_voie_gt"],
+        groupe["taux_men_total"],
+        label=secteur,
+        color=couleurs[secteur],
+    )
+
+plt.xlabel("IPS de la voie générale et technologique")
+plt.ylabel("Taux de mentions, en %")
+plt.title("IPS et taux de mentions des lycées")
+plt.legend()
+plt.savefig("figures/nuage-ips-mentions.png")
+plt.show()
+
+########################################################################
