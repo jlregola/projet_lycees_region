@@ -46,4 +46,22 @@ print("IPS")
 print(ips_aura.shape)
 print(ips_aura["uai"].isna().sum())
 print(ips_aura["ips_voie_gt"].isna().sum())
-###
+#################################################################################
+# fusion des deux df par la colonne commune "uai" et affichage du nb lignes et colonnes
+# affichage du nom des colonnes
+lycee = pd.merge(resultat_aura, ips_aura, on="uai")
+print("LYCEE")
+print("LYCEE")
+print("LYCEE")
+print(lycee.shape)
+print(lycee.columns)
+
+# codage et affichage de la df resultat créée avec un groupby secteur et .agg",
+resultat = lycee.groupby("secteur").agg(
+    nb_lycees=("uai", "count"),
+    taux_mentions_moyen=("taux_men_total", "mean"),
+    ips_moyen=("ips_voie_gt", "mean"),
+    va_moyenne=("va_men_total", "mean"),
+)
+print(resultat)
+#################################################################################

@@ -24,23 +24,17 @@ Selection des colonnes dans les df
 ```
 création des maques et df filtrés
 affichage du nb de colonnes de lignes et de valeurs manquantes par df et colonnes
+# fusion des deux df par la colonne commune "uai" et affichage du nb lignes et colonnes
+# affichage de la df resultat
 ```
 
 
 ## Résultats
 ```
-RESULTAT
-(278, 4)
-278
-0
-0
-0
-11
-
-IPS
-(450, 2)
-0
-155
+                    nb_lycees  taux_mentions_moyen   ips_moyen  va_moyenne
+secteur
+privé sous contrat        102            71.803922  128.745098   -1.434783
+public                    175            60.611429  114.104571   -2.183908
 ```
 
 
