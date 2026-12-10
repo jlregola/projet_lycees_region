@@ -25,10 +25,11 @@ Selection des colonnes dans les df
 ```
 création des maques et df filtrés
 affichage du nb de colonnes de lignes et de valeurs manquantes par df et colonnes
-# fusion des deux df par la colonne commune "uai" et affichage du nb lignes et colonnes
-# affichage de la df resultat
+fusion des deux df par la colonne commune "uai" et affichage du nb lignes et colonnes
+affichage de la df resultat
 codage et affichage à 2 décimales du coefficient de corrélation
- Codage enregistrement et affichage du nuage de points
+Codage enregistrement et affichage du nuage de points
+Codage enregistrement et affichage du graph en tranches
 ```
 
 
@@ -38,6 +39,8 @@ codage et affichage à 2 décimales du coefficient de corrélation
 secteur
 privé sous contrat        102            71.803922  128.745098   -1.434783
 public                    175            60.611429  114.104571   -2.183908
+figures\nuage-ips-mentions.png
+figures\tranches-ips.png   
 ```
 
 

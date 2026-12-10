@@ -95,3 +95,23 @@ plt.savefig("figures/nuage-ips-mentions.png")
 plt.show()
 
 ########################################################################
+# Codage enregistrement et affichage du graph en tranches
+# 2. Taux de mentions moyen par tranche d'IPS et par secteur
+bornes = [0, 110, 125, 140, 200]
+noms = ["moins de 110", "110 à 125", "125 à 140", "plus de 140"]
+lycees["tranche"] = pd.cut(lycees["ips_voie_gt"], bins=bornes, labels=noms)
+
+moyennes = lycees.groupby(["tranche", "secteur"], observed=False)[
+    "taux_men_total"
+].mean()
+tableau = moyennes.unstack()
+print(tableau.round(1))
+print(lycees.groupby(["tranche", "secteur"], observed=False).size().unstack())
+
+tableau.plot(kind="bar", color=[couleurs[s] for s in tableau.columns])
+plt.xlabel("Tranche d'IPS")
+plt.ylabel("Taux de mentions moyen, en %")
+plt.title("Taux de mentions moyen par tranche d'IPS")
+plt.xticks(rotation=0)
+plt.savefig("figures/tranches-ips.png")
+plt.show()
