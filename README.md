@@ -15,11 +15,11 @@ fr-en-indicateurs-de-resultat-des-lycees-gt_v2.csv
 ## Installer
 
 ```
-import pandas as pd
-https://github.com/jlregola/projet_lycees_region
-import matplotlib.pyplot as plt
-
-
+uv venv
+.\.venv\Scripts\activate
+uv add pandas matplotlib
+uv pip install -r requirements.txt
+uv run python main.py
 ```
 
 
@@ -39,22 +39,16 @@ Codage enregistrement et affichage du graph en tranches
 
 
 ## Résultats
-
-
 ```
 | secteur            |   nb_lycees |   taux_mentions_moyen |   ips_moyen |   va_moyenne |
 |:-------------------|------------:|----------------------:|------------:|-------------:|
 | privé sous contrat |         102 |                  71.8 |       128.7 |         -1.4 |
 | public             |         175 |                  60.6 |       114.1 |         -2.2 |
 
-Correlation = 0.77
-
+Correlation = 0.77  
+```
 ![Figures](figures/nuage-ips-mentions.png)
 ![Figures](figures/tranches-ips.png)
-
-  
-```
-
 
 ## Commentaire
 
