@@ -19,7 +19,7 @@ import pandas as pd
 https://github.com/jlregola/projet_lycees_region
 import matplotlib.pyplot as plt
 
-Selection des colonnes dans les df
+
 ```
 
 
@@ -28,6 +28,7 @@ Selection des colonnes dans les df
 
 ```
 création des maques et df filtrés
+Selection des colonnes dans les df
 affichage du nb de colonnes de lignes et de valeurs manquantes par df et colonnes
 fusion des deux df par la colonne commune "uai" et affichage du nb lignes et colonnes
 affichage de la df resultat
@@ -48,8 +49,8 @@ Codage enregistrement et affichage du graph en tranches
 
 Correlation = 0.77
 
-![Nuage IPS](figures/nuage-ips-mentions.png)
-![Tranches IPS](figures/tranches-ips.png)
+![Figures](figures/nuage-ips-mentions.png)
+![Figures](figures/tranches-ips.png)
   
 ```
 
