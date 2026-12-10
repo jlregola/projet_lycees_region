@@ -71,17 +71,17 @@ resultat = stat_lycee.groupby("secteur").agg(
 print(resultat)
 
 correlation = stat_lycee["ips_voie_gt"].corr(stat_lycee["taux_men_total"])
-
+# « Le coefficient de corrélation entre l'IPS et le taux de mentions est de 0,77. »
 print(round(correlation, 2))
 
 public = stat_lycee[stat_lycee["secteur"] == "public"]
-prive = stat_lycee[stat_lycee["secteur"] == "prive"]
+prive = stat_lycee[stat_lycee["secteur"] == "privé sous contrat"]
 
 plt.scatter(
-    public["ips_voie_gt"], public["taux_men_total"], color="blue", label="Public"
+    public["ips_voie_gt"], public["taux_men_total"], color="blue", label="public"
 )
 
-plt.scatter(prive["ips_voie_gt"], prive["taux_men_total"], color="red", label="Privé")
+plt.scatter(prive["ips_voie_gt"], prive["taux_men_total"], color="red", label="prive")
 
 plt.xlabel("IPS")
 plt.ylabel("Taux de mentions")
