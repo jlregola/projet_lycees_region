@@ -24,3 +24,26 @@ masque_2025_region_ips = (ips["code_region_insee"] == 84) & (
 ips_aura = ips[masque_2025_region_ips]
 
 ##########################################################################################
+
+# Selection des colonnes dans les df
+resultat_aura = resultat_aura[["uai", "secteur", "taux_men_total", "va_men_total"]]
+ips_aura = ips_aura[["uai", "ips_voie_gt"]]
+##########################################################################################
+# affichage du nb de colonnes de lignes et de valeurs manquantes par df et colonnes
+#
+print("RESULTAT")
+print("RESULTAT")
+print(resultat_aura.shape)
+print(len(resultat_aura))
+print(resultat_aura["uai"].isna().sum())
+print(resultat_aura["secteur"].isna().sum())
+print(resultat_aura["taux_men_total"].isna().sum())
+print(resultat_aura["va_men_total"].isna().sum())
+print()
+print()
+print("IPS")
+print("IPS")
+print(ips_aura.shape)
+print(ips_aura["uai"].isna().sum())
+print(ips_aura["ips_voie_gt"].isna().sum())
+###

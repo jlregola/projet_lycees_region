@@ -15,20 +15,32 @@ fr-en-indicateurs-de-resultat-des-lycees-gt_v2.csv
 import pandas as pd
 https://github.com/jlregola/projet_lycees_region
 
+Selection des colonnes dans les df
 ```
+
 
 
 ## Lancer
 ```
 création des maques et df filtrés
+affichage du nb de colonnes de lignes et de valeurs manquantes par df et colonnes
 ```
-```
-    
-```
+
 
 ## Résultats
 ```
+RESULTAT
+(278, 4)
+278
+0
+0
+0
+11
 
+IPS
+(450, 2)
+0
+155
 ```
 
 
