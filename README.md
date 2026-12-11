@@ -39,12 +39,12 @@ Codage enregistrement et affichage du graph en tranches
 
 
 ## Résultats
-```
-| secteur            |   nb_lycees |   taux_mentions_moyen |   ips_moyen |   va_moyenne |
-|:-------------------|------------:|----------------------:|------------:|-------------:|
-| privé sous contrat |         102 |                  71.8 |       128.7 |         -1.4 |
-| public             |         175 |                  60.6 |       114.1 |         -2.2 |
 
+| secteur | nb_lycees | taux_mentions_moyen | ips_moyen | va_moyenne |
+|:--------|----------:|--------------------:|----------:|-----------:|
+| privé sous contrat | 102 | 71.8 | 128.7 | -1.4 |
+| public             | 175 | 60.6 | 114.1 | -2.2 |
+```
 Correlation = 0.77  
 ```
 ![Figures](figures/nuage-ips-mentions.png)

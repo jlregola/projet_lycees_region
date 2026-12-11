@@ -88,6 +88,7 @@ for secteur in ["public", "privé sous contrat"]:
         color=couleurs[secteur],
     )
 
+
 plt.xlabel("IPS de la voie générale et technologique")
 plt.ylabel("Taux de mentions, en %")
 plt.title("IPS et taux de mentions des lycées")
