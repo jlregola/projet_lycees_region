@@ -54,7 +54,7 @@ lycee = pd.merge(resultat_aura, ips_aura, on="uai")
 print("LYCEE")
 print("LYCEE")
 print("LYCEE")
-print(lycee.shape)
+print("Lycée après le merge", lycee.shape)
 print(lycee.columns)
 
 # codage et affichage de la df resultat créée avec un groupby secteur et .agg",
@@ -93,6 +93,13 @@ plt.xlabel("IPS de la voie générale et technologique")
 plt.ylabel("Taux de mentions, en %")
 plt.title("IPS et taux de mentions des lycées")
 plt.legend()
+plt.figtext(
+    0.5,
+    0.95,
+    "Chaque point représente un lycée",
+    ha="center",
+    fontsize=13,
+)
 plt.savefig("figures/nuage-ips-mentions.png")
 plt.show()
 
