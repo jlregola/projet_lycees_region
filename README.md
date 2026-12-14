@@ -2,7 +2,7 @@
 
 ```
 [Brief 6 bis] Les lycées d'une région : privés et publics
-Analyser la relation entre IPS et le taux de mention au baccalauréat en distinguant les lycées publiques des lycees privés
+Analyser la relation entre IPS et le taux de mentions au baccalauréat en distinguant les lycées publics des lycees privés
 ```
 
 
@@ -40,14 +40,14 @@ uv run python main.py
 ## Opérations effectuées
 
 
-- création des maques et df filtrés pour garder l'année 2025 et la rentrée 2024-2024 et egalement la région académique choisie : AURA
-- Selection des colonnes dans les df
-- affichage du nb de colonnes de lignes et de valeurs manquantes par df et colonnes  Resultat(278, 4) et ips_aura(450, 2)
+- création des masques et df filtrés pour garder l'année 2025 et la rentrée 2024-2025 et également la région académique choisie : AURA
+- Sélection des colonnes dans les df
+- affichage du nb de colonnes de lignes et de valeurs manquantes par df et colonnes  Résultat(278, 4) et ips_aura(450, 2)
 - fusion des deux df par la colonne commune "uai" et affichage du nb lignes et colonnes (277, 5)
-- affichage de la df resultat
+- affichage de la df résultat
 - codage et affichage à 2 décimales du coefficient de corrélation
 - Codage enregistrement et affichage du nuage de points
-- Codage enregistrement et affichage du graph en tranches
+- Codage enregistrement et affichage du graphique    en tranches
 
 
 
@@ -67,14 +67,14 @@ Correlation = 0.77
 ```
 Le coefficient de corrélation entre l'IPS et le taux de mentions est de 0,77.
 
-L'étude porte sur 277 établissements 36.8% dans le secteur privé soit(102 lycées) 
-contre 63.2% (175 lycées) dans le public de l'académie AURA. Le secteur privé à en
- moyenne un IPS plus fort (128.7% contre 114.1%) et un taux de mentions plus 
- important (71,8% contre 60.6%). 
-La valeur ajoutée négative pour les deux secteurs mais le secteur privé fait 
+L'étude porte sur 277 établissements 36.8% dans le secteur privé soit 102 lycées 
+contre 63.2 % (175 lycées) dans le public de l'académie AURA. Le secteur privé a en
+ moyenne un IPS plus élevé (128.7 % contre 114.1 %) et un taux de mentions plus 
+ important (71,8 % contre 60.6 %). 
+La valeur ajoutée est négative pour les deux secteurs mais le secteur privé fait 
 légèrement mieux que le secteur public avec -1.4 contre -2.2.
-Le coefficient de corrélation à 0.77 entre IPS et taux de mentions indique 
-qu'il y a une assez forte relation entre le nombre de mentions et un IPS plus élevé.
+Le coefficient de corrélation de 0.77 entre IPS et taux de mentions indique 
+qu'il y a une assez forte relation entre l'IPS et le taux de menbtions.
 ```
 
 
